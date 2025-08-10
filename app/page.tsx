@@ -8,8 +8,8 @@ export default function Home() {
       {/* Hero Section */}
       <section className="py-52 blueprint-grid bg-primary h-screen">
         <div className="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex justify-center items-center">
-          <div className='w-1/2'>
-            <h1 className="text-4xl md:text-8xl font-bold text-foreground mb-6">
+          <div className='md:w-1/2 text-center lg:text-start'>
+            <h1 className="text-6xl md:text-8xl font-bold text-foreground mb-6">
               Custome
               <span className="text-secondary block">Solutions</span>
             </h1>
@@ -17,7 +17,7 @@ export default function Home() {
               Transform your ideas into reality with our comprehensive technical services, 
               innovative products, and expert consulting solutions.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-start">
+            <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
               <Link
                 href="/services"
                 className="inline-flex items-center px-8 py-3 bg-secondary text-primary rounded-lg hover:bg-secondary/90 transition-colors font-medium"
@@ -33,7 +33,7 @@ export default function Home() {
               </Link>
             </div>
           </div>
-          <div className='w-1/2 relative'>
+          <div className='w-1/2 relative hidden lg:block'>
             <PiGearThin className='text-white text-[28rem] absolute -top-80 left-20 animate-[spin_5s_linear_infinite]'/>
             <PiGearThin className='text-white text-[18rem] absolute right-10 animate-[reverse-spin_5s_linear_infinite]'/>
           </div>
