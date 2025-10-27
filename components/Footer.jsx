@@ -1,17 +1,18 @@
 import Link from 'next/link';
 import { Compass, Mail, Phone, MapPin } from 'lucide-react';
+import FooterContactForm from './FooterContactForm';
 
 export default function Footer() {
   return (
     <footer className="bg-card border-t border-border">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 lg:grid-cols-5 gap-8">
           {/* Company Info */}
           <div className="space-y-4">
-            <div className="flex items-center space-x-2">
-              <Compass className="h-8 w-8 text-primary" />
-              <span className="text-xl font-bold">Blueprint</span>
-            </div>
+            <Link href="/" className="flex flex-col items-start">
+              <img src="/assets/logos/primary-logo.png" alt="Shree Chamunda Engineering Works" className="h-20 w-auto" />
+              <span className="text-xs font-semibold">SHREE CHAMUNDA ENGINEERING WORKS</span>
+            </Link>
             <p className="text-muted-foreground">
               Professional blueprint solutions and technical services for modern businesses.
             </p>
@@ -36,17 +37,6 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Services */}
-          <div>
-            <h3 className="font-semibold mb-4">Services</h3>
-            <div className="space-y-2">
-              <p className="text-muted-foreground">Technical Consulting</p>
-              <p className="text-muted-foreground">Blueprint Design</p>
-              <p className="text-muted-foreground">Project Management</p>
-              <p className="text-muted-foreground">Quality Assurance</p>
-            </div>
-          </div>
-
           {/* Contact Info */}
           <div>
             <h3 className="font-semibold mb-4">Contact</h3>
@@ -64,6 +54,11 @@ export default function Footer() {
                 <span>123 Blueprint Ave, Tech City</span>
               </div>
             </div>
+          </div>
+
+          {/* Contact Form */}
+          <div className='lg:col-span-2'>
+            <FooterContactForm />
           </div>
         </div>
 

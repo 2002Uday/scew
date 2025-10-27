@@ -7,8 +7,8 @@ import Footer from '@/components/Footer';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'Blueprint Solutions - Professional Services',
-  description: 'Professional blueprint solutions and technical services',
+  title: 'Shree Chamunda Engineering Works',
+  description: 'Professional Engineering solutions and Manufacturing services',
 };
 
 export default function RootLayout({
